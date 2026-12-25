@@ -2,13 +2,19 @@
 
 **打开就能写，写完就能发。** 朗页是一款装在 Windows 上的桌面网页编辑器（Electron），在单个窗口里完成写内容、排版式、插素材、做检查，最后导出一份干净的独立 HTML 文件。
 
-- **产品官网与下载**：[https://readpage-official.app.workbuddy.host/?sharecode=WXFPH6AXMZ](https://readpage-official.app.workbuddy.host/?sharecode=WXFPH6AXMZ)
-- **直接下载安装包（EXE）**：[ReadPage-Setup-1.0.0.exe](https://readpage-official.app.workbuddy.host/downloads/ReadPage-Setup-1.0.0.exe?sharecode=WXFPH6AXMZ)
+- **产品官网（WorkBuddy 部署）**：[https://readpage-official.app.workbuddy.host/?sharecode=WXFPH6AXMZ](https://readpage-official.app.workbuddy.host/?sharecode=WXFPH6AXMZ)
+- **官网直链下载（EXE）**：[ReadPage-Setup-1.0.0.exe](https://readpage-official.app.workbuddy.host/downloads/ReadPage-Setup-1.0.0.exe?sharecode=WXFPH6AXMZ)
+- **GitHub Release 下载（EXE）**：[ReadPage-Setup-1.0.0.exe](https://github.com/room0815/readpage/releases/download/v1.0.0/ReadPage-Setup-1.0.0.exe)（也可在 [Releases 页面](https://github.com/room0815/readpage/releases/tag/v1.0.0) 查看）
 - **开源许可**：[MIT License](./LICENSE) · 版权所有 © 2026 竹意飞梦
 
 ## 下载与安装（Windows 10 及以上，64 位）
 
-点击上方「直接下载安装包（EXE）」，或打开[产品官网](https://readpage-official.app.workbuddy.host/?sharecode=WXFPH6AXMZ)点击「下载 Windows 安装包」。安装包大小为 112,043,111 字节（106.85 MiB），SHA256 为 `D3CA0F37018D0A6BD98D3E94B969F8D16401EB192ED4845F13DDD7E58954D777`。也可在 [GitHub Release 页面](https://github.com/room0815/readpage/releases/tag/v1.0.0)查看下载入口与源码压缩包。
+任选以下渠道下载 `ReadPage-Setup-1.0.0.exe`：
+
+1. **官网直链（推荐国内访问）**：[直接下载](https://readpage-official.app.workbuddy.host/downloads/ReadPage-Setup-1.0.0.exe?sharecode=WXFPH6AXMZ)，或打开[产品官网](https://readpage-official.app.workbuddy.host/?sharecode=WXFPH6AXMZ)点击「下载 Windows 安装包」（注意直链需带上 `sharecode` 参数）。
+2. **GitHub Release**：[直接下载](https://github.com/room0815/readpage/releases/download/v1.0.0/ReadPage-Setup-1.0.0.exe)，页面地址 [v1.0.0 Release](https://github.com/room0815/readpage/releases/tag/v1.0.0)。
+
+两个渠道为同一安装包：大小 112,043,111 字节（106.85 MiB），SHA256 为 `D3CA0F37018D0A6BD98D3E94B969F8D16401EB192ED4845F13DDD7E58954D777`。
 
 1. 双击运行安装向导，也可在安装目录页自定义位置。
 2. 默认安装到 `%LOCALAPPDATA%\Programs\ReadPage`（仅当前用户安装，**不需要管理员权限**）。
