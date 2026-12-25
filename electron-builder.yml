@@ -1,0 +1,28 @@
+appId: com.zhuyifeimeng.readpage
+productName: 朗页
+electronVersion: 45.3.1
+copyright: Copyright © 2026 竹意飞梦
+asar: true
+directories:
+  output: build/dist
+  buildResources: buildRes
+files:
+  - main.js
+  - page.html
+  - package.json
+  - LICENSE
+win:
+  target:
+    - target: dir
+      arch:
+        - x64
+  artifactName: ReadPage-${version}-unpacked.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowElevation: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 朗页
+  language: 2052

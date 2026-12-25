@@ -1,0 +1,24 @@
+{
+  "name": "readpage",
+  "productName": "朗页",
+  "version": "1.0.0",
+  "description": "朗页 ReadPage - 打开就能写，写完就能发的 Windows 桌面网页编辑器",
+  "main": "main.js",
+  "author": "竹意飞梦 <xmg_0706@qq.com>",
+  "copyright": "Copyright © 2026 竹意飞梦",
+  "license": "MIT",
+  "homepage": "https://github.com/room0815/readpage",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/room0815/readpage.git"
+  },
+  "scripts": {
+    "start": "electron .",
+    "pack:dir": "electron-builder --win dir",
+    "build": "python scripts/build.py"
+  },
+  "devDependencies": {
+    "electron": "45.3.1",
+    "electron-builder": "26.18.0"
+  }
+}
